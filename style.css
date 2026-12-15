@@ -198,37 +198,3 @@ body{background:var(--paper)}
     gap: 28px;
   }
 }
-/* FORCE CONTACT FORM TO RIGHT */
-.contact-layout {
-    display: flex !important;
-    flex-direction: row !important;
-    align-items: flex-start;
-    gap: 40px;
-}
-
-.contact-layout .contact-details {
-    order: 1 !important;
-    flex: 1;
-    min-width: 0;
-}
-
-.contact-layout .contact-form {
-    order: 2 !important;
-    flex: 1;
-    min-width: 0;
-    margin-left: auto;
-}
-
-@media (max-width: 700px) {
-    .contact-layout {
-        flex-direction: column !important;
-    }
-
-    .contact-layout .contact-details,
-    .contact-layout .contact-form {
-        width: 100%;
-        flex: auto;
-    }
-}
-
-

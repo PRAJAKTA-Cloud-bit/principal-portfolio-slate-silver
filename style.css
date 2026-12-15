@@ -168,3 +168,35 @@ body{background:var(--paper)}
   }
 }
 
+/* Enquiry form on the RIGHT side */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: "details form";
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-form {
+  grid-area: form;
+  width: 100%;
+  min-width: 0;
+}
+
+.contact-details {
+  grid-area: details;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "form"
+      "details";
+    gap: 28px;
+  }
+}
+
+
